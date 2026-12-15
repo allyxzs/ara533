@@ -1,0 +1,5 @@
+# Repertório de exemplo (local) — peça | tonalidade | bpm-alvo | estado
+Escala de Dó maior (2 oitavas) | C | 72 | praticando
+Arpejo Cmaj7 | C | 60 | praticando
+Escala de Sol maior | G | 84 | revisar
+Progressão ii–V–I em Dó | C | 72 | novo
